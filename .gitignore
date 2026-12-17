@@ -28,3 +28,9 @@ Thumbs.db
 # Astro
 .astro/
 *-dev.log
+
+# intern/klantmateriaal, nooit in de openbare repo
+USB/
+*.docx
+*.doc
+CLAUDE.md
